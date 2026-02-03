@@ -1,0 +1,27 @@
+{
+  "name": "henry-readme-score",
+  "version": "1.0.0",
+  "description": "Analyze and score your README files for completeness and best practices",
+  "main": "src/index.js",
+  "bin": {
+    "readme-score": "./bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node bin/cli.js",
+    "test": "node --test src/*.test.js"
+  },
+  "keywords": [
+    "readme",
+    "documentation",
+    "linter",
+    "score",
+    "quality"
+  ],
+  "author": "Henry the Great",
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^15.0.0"
+  }
+}
